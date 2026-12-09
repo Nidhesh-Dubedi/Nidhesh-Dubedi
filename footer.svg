@@ -1,0 +1,19 @@
+<svg width="100%" height="120" viewBox="0 0 1200 120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#041E2B" />
+    </linearGradient>
+    <linearGradient id="waveLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="120" rx="16" fill="url(#footGrad)" stroke="#1E293B" stroke-width="1.5" />
+  <path d="M 0 38 Q 300 8 600 38 T 1200 38" fill="none" stroke="url(#waveLine)" stroke-width="2.5">
+    <animate attributeName="d" values="M 0 38 Q 300 8 600 38 T 1200 38; M 0 38 Q 300 68 600 38 T 1200 38; M 0 38 Q 300 8 600 38 T 1200 38" dur="5s" repeatCount="indefinite" />
+  </path>
+  <text x="600" y="80" text-anchor="middle" fill="#E2E8F0" font-family="&#39;Space Grotesk&#39;, &#39;Segoe UI&#39;, sans-serif" font-size="15" font-weight="700" letter-spacing="2">ENGINEERED BY NIDHESH DUBEDI  •  AI &amp; MACHINE LEARNING</text>
+</svg>

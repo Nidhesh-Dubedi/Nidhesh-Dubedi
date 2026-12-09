@@ -1,0 +1,29 @@
+<svg width="100%" height="110" viewBox="0 0 1200 110" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#050811" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="10" y="10" width="380" height="90" rx="14" fill="url(#cardDark)" stroke="#0A66C2" stroke-width="1.8" />
+  <rect x="30" y="31" width="48" height="48" rx="10" fill="#0A66C2" />
+  <text x="54" y="63" text-anchor="middle" fill="#FFFFFF" font-family="&#39;Outfit&#39;, &#39;Segoe UI&#39;, sans-serif" font-size="24" font-weight="900">in</text>
+  <text x="94" y="50" fill="#38BDF8" font-family="&#39;Space Grotesk&#39;, &#39;Segoe UI&#39;, sans-serif" font-size="14" font-weight="800" letter-spacing="1">LINKEDIN NETWORK</text>
+  <text x="94" y="72" fill="#E2E8F0" font-family="&#39;Fira Code&#39;, monospace" font-size="12.5">/in/nidhesh-dubedi</text>
+
+  
+  <rect x="410" y="10" width="380" height="90" rx="14" fill="url(#cardDark)" stroke="#00F5D4" stroke-width="1.8" />
+  <circle cx="454" cy="55" r="24" fill="#090D16" stroke="#00F5D4" stroke-width="2" />
+  <text x="454" y="60" text-anchor="middle" fill="#00F5D4" font-family="&#39;Fira Code&#39;, monospace" font-size="14" font-weight="bold">&lt;/&gt;</text>
+  <text x="494" y="50" fill="#00F5D4" font-family="&#39;Space Grotesk&#39;, &#39;Segoe UI&#39;, sans-serif" font-size="14" font-weight="800" letter-spacing="1">GITHUB REPOSITORIES</text>
+  <text x="494" y="72" fill="#E2E8F0" font-family="&#39;Fira Code&#39;, monospace" font-size="12.5">@Nidhesh-Dubedi</text>
+
+  
+  <rect x="810" y="10" width="380" height="90" rx="14" fill="url(#cardDark)" stroke="#A855F7" stroke-width="1.8" />
+  <rect x="830" y="31" width="48" height="48" rx="10" fill="#7C3AED" />
+  <path d="M 840 46 L 854 57 L 868 46 M 840 46 L 868 46 L 868 65 L 840 65 Z" fill="none" stroke="#FFFFFF" stroke-width="2" />
+  <text x="894" y="50" fill="#C084FC" font-family="&#39;Space Grotesk&#39;, &#39;Segoe UI&#39;, sans-serif" font-size="14" font-weight="800" letter-spacing="1">DIRECT RECRUITER CONTACT</text>
+  <text x="894" y="72" fill="#E2E8F0" font-family="&#39;Fira Code&#39;, monospace" font-size="12">nidheshdubedi9@gmail.com</text>
+</svg>

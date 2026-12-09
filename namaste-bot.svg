@@ -1,0 +1,95 @@
+<svg width="340" height="340" viewBox="0 0 340 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="namasteAura" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#A855F7" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#050811" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="botShell" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+    <linearGradient id="handGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <filter id="namasteGlow">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <rect width="340" height="340" rx="22" fill="#050811" stroke="#1E293B" stroke-width="2" />
+  <circle cx="170" cy="162" r="142" fill="url(#namasteAura)" />
+
+  
+  <circle cx="170" cy="155" r="118" fill="none" stroke="#00F5D4" stroke-width="1.2" stroke-dasharray="10 10" opacity="0.4">
+    <animateTransform attributeName="transform" type="rotate" from="0 170 155" to="360 170 155" dur="18s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,-4; 0,5; 0,-4" dur="3.2s" repeatCount="indefinite" />
+
+    
+    <line x1="170" y1="54" x2="170" y2="28" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round" />
+    <circle cx="170" cy="22" r="6.5" fill="#00F5D4" filter="url(#namasteGlow)">
+      <animate attributeName="r" values="5;8;5" dur="1.6s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <rect x="84" y="84" width="14" height="40" rx="7" fill="#A855F7" />
+    <rect x="242" y="84" width="14" height="40" rx="7" fill="#A855F7" />
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0 170 104; 3 170 104; 0 170 104; -2 170 104; 0 170 104" dur="4.5s" repeatCount="indefinite" />
+      <rect x="98" y="54" width="144" height="96" rx="28" fill="url(#botShell)" stroke="#00F5D4" stroke-width="2.4" />
+
+      
+      <rect x="112" y="70" width="116" height="58" rx="16" fill="#020617" stroke="#38BDF8" stroke-width="1.5" />
+
+      
+      <ellipse cx="144" cy="96" rx="9.5" ry="10" fill="#00F5D4" filter="url(#namasteGlow)">
+        <animate attributeName="ry" values="10;1.2;10" dur="3.8s" repeatCount="indefinite" />
+      </ellipse>
+      <ellipse cx="196" cy="96" rx="9.5" ry="10" fill="#38BDF8" filter="url(#namasteGlow)">
+        <animate attributeName="ry" values="10;1.2;10" dur="3.8s" repeatCount="indefinite" />
+      </ellipse>
+
+      
+      <path d="M 152 114 Q 170 124 188 114" fill="none" stroke="#00F5D4" stroke-width="2.8" stroke-linecap="round" />
+    </g>
+
+    
+    <path d="M 116 158 L 224 158 L 238 258 L 102 258 Z" fill="url(#botShell)" stroke="#A855F7" stroke-width="2.2" />
+
+    
+    <circle cx="170" cy="226" r="15" fill="#020617" stroke="#00F5D4" stroke-width="1.6" />
+    <polygon points="170,215 177,226 170,237 163,226" fill="#00F5D4" opacity="0.85">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite" />
+    </polygon>
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,3; 0,-4; 0,3" dur="2.8s" repeatCount="indefinite" />
+
+      
+      <path d="M 116 172 Q 134 198 164 196" fill="none" stroke="#38BDF8" stroke-width="8" stroke-linecap="round" />
+      
+      <path d="M 224 172 Q 206 198 176 196" fill="none" stroke="#38BDF8" stroke-width="8" stroke-linecap="round" />
+
+      
+      <path d="M 170 162 L 157 192 L 170 206 L 183 192 Z" fill="url(#handGrad)" stroke="#FFFFFF" stroke-width="1.4" filter="url(#namasteGlow)" />
+      <line x1="170" y1="164" x2="170" y2="205" stroke="#050811" stroke-width="1.6" />
+    </g>
+  </g>
+
+  
+  <text x="170" y="294" text-anchor="middle" fill="#00F5D4" font-family="&#39;Fira Code&#39;, monospace" font-size="12" font-weight="bold" letter-spacing="2">NAMASTE // AI ENGINEER</text>
+  <text x="170" y="314" text-anchor="middle" fill="#94A3B8" font-family="&#39;Fira Code&#39;, monospace" font-size="10.5">Welcome to My Neural Portfolio</text>
+</svg>

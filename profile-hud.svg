@@ -1,0 +1,81 @@
+<svg width="100%" height="235" viewBox="0 0 1200 235" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hudBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="visorGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="235" rx="16" fill="url(#hudBg)" stroke="#1E293B" stroke-width="1.8" />
+
+  
+  <g transform="translate(115, 118)">
+    
+    <animateTransform attributeName="transform" type="translate" values="115,113; 115,123; 115,113" dur="3.2s" repeatCount="indefinite" />
+    
+    <circle r="76" fill="none" stroke="#00F5D4" stroke-width="1.2" stroke-dasharray="8 8" opacity="0.4">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite" />
+    </circle>
+    
+    <line x1="0" y1="-56" x2="0" y2="-74" stroke="#38BDF8" stroke-width="3" />
+    <circle cx="0" cy="-78" r="5.5" fill="#00F5D4">
+      <animate attributeName="r" values="4;7;4" dur="1.5s" repeatCount="indefinite" />
+    </circle>
+    
+    <rect x="-52" y="-54" width="104" height="76" rx="20" fill="#0F172A" stroke="#00F5D4" stroke-width="2.5" />
+    
+    <rect x="-62" y="-30" width="10" height="30" rx="5" fill="#A855F7" />
+    <rect x="52" y="-30" width="10" height="30" rx="5" fill="#A855F7" />
+    
+    <rect x="-40" y="-40" width="80" height="44" rx="12" fill="#020617" stroke="#38BDF8" stroke-width="1.5" />
+    
+    <circle cx="-18" cy="-18" r="7.5" fill="url(#visorGrad)">
+      <animate attributeName="ry" values="7.5;1;7.5" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="18" cy="-18" r="7.5" fill="url(#visorGrad)">
+      <animate attributeName="ry" values="7.5;1;7.5" dur="4s" repeatCount="indefinite" />
+    </circle>
+    
+    <rect x="-20" y="-4" width="40" height="3" rx="1.5" fill="#00F5D4">
+      <animate attributeName="width" values="14;40;14" dur="1.2s" repeatCount="indefinite" />
+      <animate attributeName="x" values="-7;-20;-7" dur="1.2s" repeatCount="indefinite" />
+    </rect>
+    
+    <path d="M -36 30 L 36 30 L 44 64 L -44 64 Z" fill="#0F172A" stroke="#A855F7" stroke-width="2" />
+    <text y="51" text-anchor="middle" fill="#00F5D4" font-family="&#39;Fira Code&#39;, monospace" font-size="11" font-weight="bold">AI-BOT</text>
+  </g>
+
+  
+  <text x="245" y="42" fill="#00F5D4" font-family="&#39;Space Grotesk&#39;, &#39;Segoe UI&#39;, sans-serif" font-size="18" font-weight="800" letter-spacing="1.5">RECRUITER SNAPSHOT // VERIFIED ENGINEERING BENCHMARKS</text>
+  <line x1="245" y1="54" x2="1165" y2="54" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <rect x="245" y="70" width="215" height="72" rx="12" fill="#060B16" stroke="#00F5D4" stroke-width="1.3" />
+  <text x="262" y="98" fill="#00F5D4" font-family="&#39;Outfit&#39;, &#39;Segoe UI&#39;, sans-serif" font-size="24" font-weight="900">92% ACC</text>
+  <text x="262" y="122" fill="#94A3B8" font-family="&#39;Fira Code&#39;, monospace" font-size="11.5">RAG Teaching Assistant</text>
+
+  
+  <rect x="478" y="70" width="215" height="72" rx="12" fill="#060B16" stroke="#A855F7" stroke-width="1.3" />
+  <text x="495" y="98" fill="#C084FC" font-family="&#39;Outfit&#39;, &#39;Segoe UI&#39;, sans-serif" font-size="24" font-weight="900">91% PREC</text>
+  <text x="495" y="122" fill="#94A3B8" font-family="&#39;Fira Code&#39;, monospace" font-size="11.5">Fraud Detection Engine</text>
+
+  
+  <rect x="711" y="70" width="215" height="72" rx="12" fill="#060B16" stroke="#38BDF8" stroke-width="1.3" />
+  <text x="728" y="98" fill="#38BDF8" font-family="&#39;Outfit&#39;, &#39;Segoe UI&#39;, sans-serif" font-size="24" font-weight="900">R² = 0.92</text>
+  <text x="728" y="122" fill="#94A3B8" font-family="&#39;Fira Code&#39;, monospace" font-size="11.5">Predictive Regression</text>
+
+  
+  <rect x="944" y="70" width="221" height="72" rx="12" fill="#060B16" stroke="#10B981" stroke-width="1.3" />
+  <text x="961" y="98" fill="#34D399" font-family="&#39;Outfit&#39;, &#39;Segoe UI&#39;, sans-serif" font-size="24" font-weight="900">89% ACC</text>
+  <text x="961" y="122" fill="#94A3B8" font-family="&#39;Fira Code&#39;, monospace" font-size="11.5">Financial Sentiment NLP</text>
+
+  
+  <rect x="245" y="158" width="920" height="52" rx="10" fill="#060B16" stroke="#1E293B" stroke-width="1.2" />
+  <text x="265" y="189" fill="#E2E8F0" font-family="&#39;Fira Code&#39;, monospace" font-size="12.5">
+    <tspan fill="#00F5D4" font-weight="bold">ROLE:</tspan> AI &amp; ML Engineer   |   <tspan fill="#A855F7" font-weight="bold">DEGREE:</tspan> BCA (90%+ AI/ML Track)   |   <tspan fill="#38BDF8" font-weight="bold">BASE:</tspan> Surat, India (Open to Remote/Hybrid)
+  </text>
+</svg>
