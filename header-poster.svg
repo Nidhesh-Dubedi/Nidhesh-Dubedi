@@ -23,7 +23,7 @@
   <circle cx="42" cy="34" r="5" fill="#C4EE54">
     <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <text x="56" y="39" fill="#E2E8F0" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="14" font-weight="600" letter-spacing="0.5">Open to relocation: Ahmedabad, Gujarat</text>
+  <text x="56" y="39" fill="#E2E8F0" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="14" font-weight="600" letter-spacing="0.5">Location: Surat, Gujarat</text>
   <text x="1164" y="39" text-anchor="end" fill="#E2E8F0" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="14" font-weight="600" letter-spacing="0.5">Surat, Gujarat, India</text>
   <line x1="36" y1="54" x2="1164" y2="54" stroke="#3B82F6" stroke-width="1.2" opacity="0.5"/>
 
